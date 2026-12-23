@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Music Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2>🎵 MelodyAI</h2>
+        <span>Create your own music</span>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <p class="tag">YOUR PERSONAL MUSIC STUDIO</p>
+            <h1>AI Music Generator 🎹</h1>
+            <p>Create melodies, play music, and download your creations.</p>
+        </section>
+
+        <section class="studio">
+            <h2>🎼 Create a New Melody</h2>
+
+            <label for="genre">Music Style</label>
+            <select id="genre">
+                <option value="classical">Classical</option>
+                <option value="jazz">Jazz</option>
+                <option value="ambient">Ambient</option>
+                <option value="pop">Pop</option>
+            </select>
+
+            <label for="tempo">Tempo: <span id="tempoValue">110</span> BPM</label>
+            <input type="range" id="tempo" min="60" max="180" value="110">
+
+            <label for="length">Melody Length</label>
+            <select id="length">
+                <option value="8">8 Notes</option>
+                <option value="16" selected>16 Notes</option>
+                <option value="24">24 Notes</option>
+                <option value="32">32 Notes</option>
+            </select>
+
+            <button id="generateBtn" class="primary">
+                ✨ Generate Melody
+            </button>
+
+            <div id="message" aria-live="polite">
+                Your melody will appear here.
+            </div>
+
+            <div class="visualizer" id="visualizer"></div>
+
+            <div class="controls">
+                <button id="playBtn" class="play">▶ Play Music</button>
+                <button id="stopBtn" class="secondary">■ Stop</button>
+                <button id="downloadBtn" class="secondary">⬇ Download WAV</button>
+            </div>
+
+            <h3>🎹 Generated Notes</h3>
+            <div id="notes" class="notes">
+                Generate a melody to see the notes.
+            </div>
+        </section>
+
+        <section class="info-cards">
+            <article>
+                <span>🎹</span>
+                <h3>Melody Creation</h3>
+                <p>Generate new sequences of musical notes.</p>
+            </article>
+            <article>
+                <span>🎧</span>
+                <h3>Audio Playback</h3>
+                <p>Listen to the melody directly in your browser.</p>
+            </article>
+            <article>
+                <span>💾</span>
+                <h3>Download Music</h3>
+                <p>Save your generated melody as a WAV file.</p>
+            </article>
+        </section>
+
+        <footer>Made with 💜 | MelodyAI Music Studio</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
